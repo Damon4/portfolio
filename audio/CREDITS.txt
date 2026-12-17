@@ -1,0 +1,17 @@
+Ludwig van Beethoven
+Sonata No. 14 in C-sharp minor, Op. 27 No. 2 — I. Adagio sostenuto
+
+moonlight1.mid is the unmodified first movement from The Mutopia Project.
+Engraved by Stewart Holmes, Mutopia-2007/02/11-276.
+Source edition by A. Winterberger (Berners, 1908).
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=276
+DEMIAN interprets the MIDI with a new tempo map, voicing and pedalling,
+and rearticulates the repeated E4s in bars 9 and 46. The MIDI and this
+musical arrangement are made available under CC BY-SA 2.5.
+https://creativecommons.org/licenses/by-sa/2.5/
+
+The sixteen MP3 files are converted, level-adjusted extracts from the
+University of Iowa Musical Instrument Samples by Lawrence Fritts.
+Steinway & Sons model B, pianissimo.
+https://theremin.music.uiowa.edu/MISpiano.html
+https://theremin.music.uiowa.edu/mis.html
