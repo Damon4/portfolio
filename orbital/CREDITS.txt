@@ -1,0 +1,22 @@
+ORBITAL • Earth maps
+
+day.webp / day-2k.webp
+NASA Earth Observatory, Blue Marble: Next Generation, July 2004 base map.
+Original 5400 × 2700 JPEG. Resized to 4096 × 2048 and 2048 × 1024.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/
+
+night.webp
+NASA Earth Observatory, Black Marble 2016 color global composite, Suomi NPP VIIRS.
+Original 3600 × 1800 JPEG. Resized to 2048 × 1024.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+
+clouds.webp
+NASA Goddard Space Flight Center, Reto Stöckli, The Blue Marble (2002).
+Grayscale from the global 2048 × 1024 cloud composite.
+https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/
+https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/cloud_combined_2048.tif
+
+NASA Earth Science image reuse guidance
+https://science.nasa.gov/earth/faq/
+
+Earth rendering and the atlas website are original to this portfolio demo.
